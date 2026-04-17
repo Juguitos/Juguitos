@@ -1,167 +1,127 @@
-```
-     ██╗██╗   ██╗ ██████╗ ██╗   ██╗██╗████████╗ ██████╗ ███████╗
-     ██║██║   ██║██╔════╝ ██║   ██║██║╚══██╔══╝██╔═══██╗██╔════╝
-     ██║██║   ██║██║  ███╗██║   ██║██║   ██║   ██║   ██║███████╗
-██   ██║██║   ██║██║   ██║██║   ██║██║   ██║   ██║   ██║╚════██║
-╚█████╔╝╚██████╔╝╚██████╔╝╚██████╔╝██║   ██║   ╚██████╔╝███████║
- ╚════╝  ╚═════╝  ╚═════╝  ╚═════╝ ╚═╝   ╚═╝    ╚═════╝ ╚══════╝
-```
+<h1 align="center">Luis Daniel | @Juguitos</h1>
+<p align="center">
+  Offensive Security Enthusiast, Pentester, Red Team Learner, and Tool Builder
+</p>
 
-<div align="center">
+<p align="center">
+  I build offensive security tools, study Active Directory and web exploitation, and sharpen skills through labs, CTFs, and hands-on practice.
+</p>
 
-### `> whoami`
-**Luis Daniel** — Offensive Security Enthusiast & Tool Developer
-
-[![HackTheBox](https://img.shields.io/badge/HackTheBox-111927?style=for-the-badge&logo=hackthebox&logoColor=9FEF00)](https://app.hackthebox.com/profile/overview)
-[![GitHub](https://img.shields.io/badge/GitHub-Juguitos-181717?style=for-the-badge&logo=github)](https://github.com/Juguitos)
-[![Mexico](https://img.shields.io/badge/Mexico-006847?style=for-the-badge&logo=googlemaps&logoColor=white)](#)
-
-</div>
+<p align="center">
+  <a href="https://github.com/Juguitos?tab=repositories">Repositories</a> •
+  <a href="https://app.hackthebox.com/users/1824788">Hack The Box</a> •
+  <a href="https://dqniel78.xo.je/">Website</a> •
+  <a href="https://xoloc2.vercel.app/">XoloC2</a>
+</p>
 
 ---
+
+## `whoami`
 
 ```bash
-┌──(juguitos㉿kali)-[~]
-└─$ cat /etc/profile.d/about_me.sh
+name="Luis Daniel"
+alias="Juguitos"
+focus=("Pentesting" "Red Team" "Active Directory" "Web Security" "Bug Bounty" "CTFs")
+current_build="XoloC2"
+location="Mexico"
 ```
 
-```bash
-#!/bin/bash
-# ======================================
-#   Luis Daniel | @Juguitos
-#   Pentester | Red Teamer | Tool Dev
-# ======================================
-
-ALIAS="Juguitos"
-LOCATION="Mexico"
-FOCUS=("Pentesting" "Red Team" "Active Directory" "Bug Bounty" "CTFs")
-CURRENT_PROJECT="XoloC2 — Python C2 framework for authorized pentesting"
-BUILDING=("C2 Frameworks" "Offensive Tools" "WAF Bypass Labs")
-LEARNING="Always evolving, always hacking."
-```
+I like building tools, breaking things in controlled environments, and understanding how attacks really work under the hood.
 
 ---
 
-### `> cat /proc/skills`
+## Tech stack
 
-<div align="center">
-
-#### Languages
-![Python](https://img.shields.io/badge/Python-14354C?style=flat-square&logo=python&logoColor=white)
-![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnu-bash&logoColor=white)
-![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
-![C](https://img.shields.io/badge/C/C++-00599C?style=flat-square&logo=c%2B%2B&logoColor=white)
-
-#### Offensive Security
-![Kali Linux](https://img.shields.io/badge/Kali_Linux-557C94?style=flat-square&logo=kalilinux&logoColor=white)
-![Burp Suite](https://img.shields.io/badge/Burp_Suite-FF6633?style=flat-square&logo=burpsuite&logoColor=white)
-![Metasploit](https://img.shields.io/badge/Metasploit-2596CD?style=flat-square&logo=metasploit&logoColor=white)
-![Nmap](https://img.shields.io/badge/Nmap-0E83CD?style=flat-square&logo=nmap&logoColor=white)
-![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=flat-square&logo=wireshark&logoColor=white)
-![BloodHound](https://img.shields.io/badge/BloodHound-DC143C?style=flat-square&logo=github&logoColor=white)
-![Impacket](https://img.shields.io/badge/Impacket-FF4500?style=flat-square&logo=python&logoColor=white)
-![CrackMapExec](https://img.shields.io/badge/CrackMapExec-333333?style=flat-square&logo=linux&logoColor=white)
-
-#### Tools & Platforms
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-
-</div>
+<p>
+  <img src="https://img.shields.io/badge/Python-111111?style=for-the-badge&logo=python" />
+  <img src="https://img.shields.io/badge/Go-111111?style=for-the-badge&logo=go" />
+  <img src="https://img.shields.io/badge/PHP-111111?style=for-the-badge&logo=php" />
+  <img src="https://img.shields.io/badge/Bash-111111?style=for-the-badge&logo=gnubash" />
+  <img src="https://img.shields.io/badge/FastAPI-111111?style=for-the-badge&logo=fastapi" />
+  <img src="https://img.shields.io/badge/Linux-111111?style=for-the-badge&logo=linux" />
+  <img src="https://img.shields.io/badge/Docker-111111?style=for-the-badge&logo=docker" />
+  <img src="https://img.shields.io/badge/Git-111111?style=for-the-badge&logo=git" />
+</p>
 
 ---
 
-### `> spotlight --project XoloC2`
+## Featured projects
 
-<div align="center">
+### [XoloC2](https://github.com/Juguitos/XoloC2)
+Open-source Command & Control framework for authorized penetration testing.
 
-```
-┌─────────────────────────────────────────────────────────────────────┐
-│                                                                     │
-│   ██╗  ██╗ ██████╗ ██╗      ██████╗  ██████╗██████╗               │
-│    ╚██╗██╔╝██╔═══██╗██║     ██╔═══██╗██╔════╝╚════██╗              │
-│     ╚███╔╝ ██║   ██║██║     ██║   ██║██║      █████╔╝              │
-│     ██╔██╗ ██║   ██║██║     ██║   ██║██║     ██╔═══╝               │
-│    ██╔╝ ██╗╚██████╔╝███████╗╚██████╔╝╚██████╗███████╗              │
-│    ╚═╝  ╚═╝ ╚═════╝ ╚══════╝ ╚═════╝  ╚═════╝╚══════╝              │
-│                                                                     │
-│   Web-based C2 framework · Python · FastAPI · WebSockets            │
-└─────────────────────────────────────────────────────────────────────┘
-```
+- Four beacon types: Python, Java, Go, and PowerShell
+- Zero external dependencies on the target for core agents
+- Encrypted comms, PTY shell, SOCKS5 tunneling, file operations, and engagement reporting
+- Web dashboard and public project site available
 
-</div>
+Links: [Repository](https://github.com/Juguitos/XoloC2) · [Live Demo](https://xoloc2.vercel.app/)
 
-> **XoloC2** is a web-based Command & Control framework built for authorized penetration testing.
-> Named after the *Xoloitzcuintle* — the ancient Mexican hairless dog, guardian of the underworld.
+### [PayloadForge](https://github.com/Juguitos/payloadforge)
+WAF bypass payload laboratory for web application testing.
 
-```
-BEACON         →  Python stdlib only — no pip install on target
-EVASION        →  Sandbox detection · Process masquerade · XOR encryption · Traffic camouflage
-PERSISTENCE    →  Windows Registry / Linux crontab
-POST-EXPLOIT   →  PTY shell · Screenshot · File upload/exfil · Process management
-PIVOTING       →  HTTP-tunnelled SOCKS5 proxy — proxychains ready
-OPERATOR UI    →  Real-time dashboard · JWT auth · IP whitelist · TLS out of the box
-```
+- Curated payloads for XSS, SQLi, SSTI, LFI, IDOR, SSRF, XXE, JWT, LDAP, NoSQL, and more
+- Mutation engine with multiple encoding and obfuscation techniques
+- Export-ready payload sets for tools like Burp Intruder and ffuf
+- Built as a self-hosted PHP tool
 
-[![XoloC2](https://img.shields.io/badge/XoloC2-View_Repo-00ff41?style=for-the-badge&logo=github&logoColor=black)](https://github.com/Juguitos/XoloC2)
+Links: [Repository](https://github.com/Juguitos/payloadforge)
 
----
+### [AutoBspwm](https://github.com/Juguitos/AutoBspwm)
+Automatic BSPWM setup for Kali Linux with a custom RX7-themed environment.
 
-### `> ls -la ./projects/`
+- Installs BSPWM, SXHKD, Polybar, Rofi, Picom, Kitty, Dunst, ZSH, and optional Neovim setup
+- Focused on a clean offensive-security workstation setup
+- Includes custom scripts, theming, fonts, and workflow tweaks
 
-| Project | Description | Stars | Tech |
-|---------|-------------|:-----:|------|
-| [XoloC2](https://github.com/Juguitos/XoloC2) | Web-based C2 framework — PTY shell, SOCKS5 pivot, sandbox evasion, file exfil | — | `Python` `FastAPI` |
-| [payloadforge](https://github.com/Juguitos/payloadforge) | WAF Bypass Payload Lab — XSS, SQLi, SSTI, LFI, IDOR mutations | ⭐ 7 | `PHP` |
-| [AutoBspwm](https://github.com/Juguitos/AutoBspwm) | Auto-installer for BSPWM on Kali Linux with RX7 theme | ⭐ 8 | `Shell` |
-| [gophish_fileAttachmentModding](https://github.com/Juguitos/gophish_fileAttachmentModding) | GoPhish fork with file attachment support for phishing campaigns | — | `Go` |
+Links: [Repository](https://github.com/Juguitos/AutoBspwm)
+
+### [gophish_fileAttachmentModding](https://github.com/Juguitos/gophish_fileAttachmentModding)
+A hardened GoPhish fork for authorized phishing simulations and security awareness campaigns.
+
+- Attachment tracking support
+- Tracking document generation for DOCX and XLSX
+- Header and server fingerprint modifications
+- Built for controlled, authorized security exercises
+
+Links: [Repository](https://github.com/Juguitos/gophish_fileAttachmentModding)
 
 ---
 
-### `> cat /var/log/stats.log`
+## Certifications
 
-<div align="center">
+Public verification links:
 
-<img src="https://github-readme-stats.vercel.app/api?username=Juguitos&show_icons=true&theme=radical&hide_border=true&bg_color=0d1117&title_color=00ff41&icon_color=00ff41&text_color=c9d1
-d9&ring_color=00ff41" width="48%" />
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=Juguitos&theme=radical&hide_border=true&background=0d1117&ring=00ff41&fire=00ff41&currStreakLabel=00ff41&sideLabels=c9d1d
-9&dates=c9d1d9&currStreakNum=00ff41&sideNums=00ff41" width="48%" />
+<p>
+  <a href="https://api.accredible.com/v1/frontend/credential_website_embed_image/badge/166208757">
+    <img src="https://api.accredible.com/v1/frontend/credential_website_embed_image/badge/166208757" alt="Certification badge 01" height="120" />
+  </a>
+  <a href="https://api.accredible.com/v1/frontend/credential_website_embed_image/badge/167909565">
+    <img src="https://api.accredible.com/v1/frontend/credential_website_embed_image/badge/167909565" alt="Certification badge 02" height="120" />
+  </a>
+</p>
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Juguitos&layout=compact&theme=radical&hide_border=true&bg_color=0d1117&title_color=00ff41&text_color=c9d1d9" widt
-h="40%" />
-
-</div>
-
----
-
-### `> netstat -an | grep ESTABLISHED`
-
-<div align="center">
-
-```
-ESTABLISHED  →  C2 Development        [XoloC2]
-ESTABLISHED  →  Active Directory       [Kerberoast · BloodHound · ACL Abuse]
-ESTABLISHED  →  Red Team Ops           [Evasion · Pivoting · Post-Exploitation]
-ESTABLISHED  →  Bug Bounty Hunting     [XSS · SQLi · WAF Bypass]
-ESTABLISHED  →  CTF Competitions       [HackTheBox · Boot2Root]
-```
-
-</div>
+- [INE Credential 01](https://certs.ine.com/977a5586-689b-40c1-882c-96b720888844#acc.D1rfsmSj)
+- [INE Credential 02](https://certs.ine.com/faaf029d-131c-4b7a-8aa6-343ee560df1f#acc.NEUKsOzB)
 
 ---
 
-<div align="center">
+## Practice and learning
 
-```
-  ╔══════════════════════════════════════╗
-  ║  "Animo — pura enumeracion           ║
-  ║   y la escalada es 1 paso solo."     ║
-  ╚══════════════════════════════════════╝
-        Hack the Planet.
-```
+- [Hack The Box profile](https://app.hackthebox.com/users/1824788)
+- Active Directory labs
+- Web exploitation practice
+- Bug bounty methodology
+- CTF environments
 
-![Visitors](https://komarev.com/ghpvc/?username=Juguitos&color=00ff41&style=flat-square&label=Profile+Views)
+---
 
-</div>
+## Find me online
+
+- GitHub: [@Juguitos](https://github.com/Juguitos)
+- Website: [dqniel78.xo.je](https://dqniel78.xo.je/)
+- Project site: [xoloc2.vercel.app](https://xoloc2.vercel.app/)
+
+---
+
+> I care about building things that are useful in real offensive security workflows, not just projects that look good in a screenshot.
